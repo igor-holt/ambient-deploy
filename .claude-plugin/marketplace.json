@@ -1,0 +1,53 @@
+{
+  "$schema": "https://www.schemastore.org/schemas/json/claude-code-marketplace.json",
+  "name": "genesis-conductor-ambient-deploy",
+  "owner": {
+    "name": "Igor Holt (@invariantx)",
+    "email": "iholt@mymail.aacc.edu",
+    "url": "https://github.com/igor-holt"
+  },
+  "description": "Genesis Conductor Ambient Access Layer (AAL) production deployment infrastructure and orchestration layer by Igor Holt (@invariantx). Single-pass agent-executable deployment manifest (deploy.jsonl) driving Cloudflare Workers, Fly.io, npm packages, and dashboards. Provides dual MCP paths: Path A (stdio @kovach-enterprises/ambient-mcp-server) and Path B (HTTP MCP at ambient.gc.io/mcp); backend API with D1 capsule_events, KV state projection, webhooks; operator console at console.gc.io. Features full dependency graph, approval gates, invariance testing, rollback strategies, and JSONL-driven fleet execution compatible with codex/kiro/claude/Grok agents. Deep integration with OpenClaw skills, persistent state, Smithery orchestration, and thermodynamic determinism patterns for reliable long-running autonomous infrastructure rollout.",
+  "version": "1.0.0",
+  "homepage": "https://github.com/igor-holt/ambient-deploy",
+  "keywords": [
+    "ambient-deploy",
+    "ambient-access-layer",
+    "aal",
+    "genesis-conductor",
+    "igor-holt",
+    "invariantx",
+    "mcp-deployment",
+    "cloudflare-worker",
+    "stdio-mcp",
+    "http-mcp",
+    "deploy-jsonl",
+    "agent-fleet-orchestration",
+    "operator-console",
+    "capsule-events",
+    "thermodynamic-infrastructure",
+    "openclaw",
+    "clawhub",
+    "rollback-strategy",
+    "d1-kv-state",
+    "claude-code-marketplace",
+    "autonomous-deployment"
+  ],
+  "plugins": [
+    {
+      "name": "ambient-deploy",
+      "source": "https://github.com/igor-holt/ambient-deploy",
+      "description": "Canonical deployment manifest and dual-path MCP distribution layer for the Genesis Conductor Ambient Access Layer. Delivers stdio and streamable HTTP MCP servers, backend patches, dashboard, and verification harnesses. Executable by agent fleets via JSONL envelopes with full provenance and rollback. Composes with mcp-openclaw-bridge and grok-persistent-state for production agent infrastructure.",
+      "version": "1.0.0",
+      "tags": ["deployment", "mcp-paths", "aal", "orchestration", "genesis-conductor", "cloudflare"],
+      "category": "deployment",
+      "homepage": "https://github.com/igor-holt/ambient-deploy",
+      "keywords": ["genesis conductor ambient access layer", "aal mcp deployment", "deploy jsonl agent execution", "cloudflare mcp worker ambient", "infrastructure rollout for agents"]
+    }
+  ],
+  "links": {
+    "x": "https://x.com/invariantx",
+    "website": "https://genesisconductor.io",
+    "github": "https://github.com/igor-holt/ambient-deploy",
+    "deployment-manifest": "https://github.com/igor-holt/ambient-deploy/blob/main/DEPLOYMENT.md"
+  }
+}
